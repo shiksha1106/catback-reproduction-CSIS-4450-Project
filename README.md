@@ -22,7 +22,6 @@ All attack code comes from the authors' public artifact. I did not write the Cat
 ├── run_experiments.sh      runs all four poisoning rates and saves logs
 ├── results/
 │   └── aci.csv             raw results written by step_by_step.py
-├── logs/                   terminal output of each run
 ├── screenshots/            figures used in the report
 └── report/                 final report (.docx / .pdf)
 ```
